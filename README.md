@@ -8,7 +8,7 @@ The project is built using HTML, CSS, and JavaScript and focuses mainly on UI de
 What is special in this project :- 
 A modern homepage layout.
 
-Watch catalogue section.
+- Watch catalogue section.
 
 Detailed information about different watches.
 
@@ -16,7 +16,7 @@ Testimonials section.
 
 Smooth animations and simple interactions.
 
-Technologies I used
+- Technologies I used
 
 1.HTML
 2.CSS
