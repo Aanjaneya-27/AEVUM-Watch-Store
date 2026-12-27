@@ -19,5 +19,5 @@ Smooth animations and simple interactions.
 - Technologies I used
 
 1.HTML
-2.CSS
+2.CSS.
 3.JavaScript.
