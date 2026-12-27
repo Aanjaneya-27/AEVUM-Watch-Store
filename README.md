@@ -20,4 +20,4 @@ Smooth animations and simple interactions.
 
 1.HTML
 2.CSS
-3.JavaScri
+3.JavaScr
